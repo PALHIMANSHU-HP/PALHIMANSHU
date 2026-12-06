@@ -1,17 +1,78 @@
-# 💫 About Me:
-# 👋 Hi, I'm Himanshu!<br><br>💻 BCA Student | Tech Enthusiast | Aspiring Developer<br><br>I'm passionate about technology, programming, and software development. I enjoy exploring new technologies, learning programming languages, and creating projects that help me improve my skills.<br><br>### 🚀 What I'm Learning<br>- Python<br>- Java<br>- HTML & CSS<br>- JavaScript<br>- Data Analytics<br><br>### 🎯 My Goals<br>- Become a skilled Software Developer.<br>- Build real-world projects.<br>- Improve my problem-solving skills.<br>- Explore new technologies and contribute to open-source projects.<br><br>### 💡 My Motto<br>"Learn something new every day and turn ideas into reality through code!"<br><br>
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:101820,100:00FF88&height=220&section=header&text=HIMANSHU%20PAL&fontSize=52&fontColor=ffffff&fontAlignY=38&desc= BCA%20STUDENT%20%7C%20ASPIRING%20DEVELOPER&descSize=16&descColor=ffffff&descAlignY=58"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its__himanshu__09_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/himanshu-pal-9a9806269) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Himanshu Pal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:himanshupal6392ca@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Learning+New+Things+Every+Day;Exploring+Programming+%26+Technology;Building+My+Future+One+Step+At+A+Time" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PALHIMANSHU&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PALHIMANSHU&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PALHIMANSHU&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<br/>
 
+[![GitHub](https://img.shields.io/badge/GitHub-PALHIMANSHU-00FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/PALHIMANSHU)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-111111?style=for-the-badge&logo=instagram&logoColor=00FF88)](https://instagram.com/its__himanshu__09_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=00FF88)](https://www.linkedin.com/in/himanshu-pal-9a9806269/)
+
+</div>
+
+---
+
+## 👨‍💻 ABOUT ME
+
+<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+Hey there! I'm **Himanshu Pal** 👋
+
+🎓 BCA Student
+
+💻 Beginner Programmer
+
+🚀 Aspiring Software Developer
+
+🌱 Currently learning programming and exploring the world of technology.
+
+I believe that every small step in learning takes us closer to our goals. I'm here to learn, practice, experiment, and grow as a developer.
+
+<br clear="right"/>
+
+---
+
+## 🚀 MY LEARNING JOURNEY
+
+<div align="center">
+
+| Technology | My Status |
+|:---|:---:|
+| 🐍 Python | 🌱 Learning |
+| ☕ Java | 🌱 Learning |
+| 🌐 HTML | 🌱 Learning |
+| 🎨 CSS | 🌱 Learning |
+| ⚡ JavaScript | 📖 Exploring |
+| 🗄️ MySQL | 🌱 Learning |
+| 📊 Power BI | 📖 Exploring |
+
+</div>
+
+## ⚡ TECHNOLOGIES & TOOLS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,react,git,github,vscode&theme=dark" />
+
+</div>
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PALHIMANSHU&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&count_private=false" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=PALHIMANSHU&theme=chartreuse-dark&hide_border=true&background=000000" />
+
+<br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PALHIMANSHU&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" />
+
+</div>
+
+---
 
 <!-- Snake Game Repo View -->
 
@@ -20,16 +81,57 @@
 </div>
 
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=PALHIMANSHU&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 🏆 GITHUB TROPHIES
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<div align="center">
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=PALHIMANSHU&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://github-profile-trophy.vercel.app/?username=PALHIMANSHU&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=PALHIMANSHU&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🎯 MY GOALS
+
+- [ ] Strengthen my programming fundamentals.
+- [ ] Learn Python and Java.
+- [ ] Improve problem-solving skills.
+- [ ] Build my first real-world projects.
+- [ ] Explore Web Development.
+- [ ] Learn Data Analytics.
+- [ ] Contribute to Open Source.
+
+---
+
+## 💬 MY DEVELOPER PHILOSOPHY
+
+<div align="center">
+
+### "Don't compare your beginning with someone else's journey."
+
+**Learn. Practice. Fail. Improve. Repeat.**
+
+</div>
+
+---
+
+## 🌐 LET'S CONNECT
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00FF88)](https://instagram.com/its__himanshu__09_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF88)](https://www.linkedin.com/in/himanshu-pal-9a9806269/)
+[![Email](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00FF88)](mailto:himanshupal6392ca@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF88)](https://github.com/PALHIMANSHU)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=PALHIMANSHU&style=for-the-badge&color=00FF88&label=PROFILE+VISITORS" />
+
+<br/><br/>
+
+### 🖤 THANKS FOR VISITING MY PROFILE!
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:101820,100:000000&height=120&section=footer"/>
+
+</div>
