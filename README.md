@@ -122,7 +122,6 @@ I believe that every small step in learning takes us closer to our goals. I'm he
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00FF88)](https://instagram.com/its__himanshu__09_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF88)](https://www.linkedin.com/in/himanshu-pal-9a9806269/)
 [![Email](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00FF88)](mailto:himanshupal6392ca@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF88)](https://github.com/PALHIMANSHU)
 
 <br/>
 
